@@ -4,7 +4,7 @@ Expediente técnico de documentación de software (Fase II).
 
 - **Universidad:** Universidad Florencio del Castillo
 - **Curso:** Documentación de Software
-- **Profesor:** Jeinner Estrada Solano
+- **Profesor:** 
 - **Integrantes:** Lindsay Salazar Alvarez, Joshua Viquez Navarro
 
 ## Descripción
